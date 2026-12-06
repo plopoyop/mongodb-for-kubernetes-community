@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.1](https://github.com/plopoyop/mongodb-for-kubernetes-community/tree/0.6.1) (2026-12-06)
+
+[Full Changelog](https://github.com/plopoyop/mongodb-for-kubernetes-community/compare/0.6.0...0.6.1)
+
+## ⚙️ Dependencies
+
+- fix\(ci\): update renovatebot/github-action action \(v46.3.14 → v46.3.15\) [\#83](https://github.com/plopoyop/mongodb-for-kubernetes-community/pull/83) ([plopoyop](https://github.com/plopoyop))
+
 ## [0.6.0](https://github.com/plopoyop/mongodb-for-kubernetes-community/tree/0.6.0) (2026-11-25)
 
 [Full Changelog](https://github.com/plopoyop/mongodb-for-kubernetes-community/compare/0.5.0...0.6.0)
